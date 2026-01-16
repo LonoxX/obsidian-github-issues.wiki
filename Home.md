@@ -22,10 +22,10 @@ Welcome to the documentation for the GitHub Issues plugin!
 
 ## Feature Guides
 
-- [[features/Issue-Tracking|Issue-Tracking]] - Issue & Pull Request tracking
-- [[features/Projects-Integration|Projects-Integration]] - GitHub Projects v2 & Kanban
-- [[features/Sub-Issues|Sub-Issues]] - Sub-Issues support
-- [[features/Markdown-Notes|Markdown-Notes]] - Markdown notes generation
+- [[Issue-Tracking]] – Issue & Pull Request Tracking
+- [[Projects-Integration]] – GitHub Projects v2 & Kanban
+- [[Sub-Issues]] – Sub-Issues support
+- [[Markdown-Notes]] – Markdown notes generation
 
 ## Quick Links
 
