@@ -75,6 +75,7 @@ Your issues and pull requests will be created as markdown files in your vault.
 
 ## Next Steps
 
+- [[Settings-Profiles]] - Set up reusable configuration profiles
 - [[Repository-Settings]] - Configure issue/PR tracking per repository
 - [[Project-Settings]] - Set up GitHub Projects and Kanban view
 - [[Sync-Settings]] - Configure automatic sync and cleanup

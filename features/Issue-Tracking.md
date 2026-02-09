@@ -6,7 +6,7 @@ Track GitHub issues and pull requests directly in your Obsidian vault. Each issu
 
 - Track multiple repositories simultaneously
 - Automatic sync on startup and in the background
-- Filter by labels, assignees, and status
+- Filter by labels, assignees, reviewers, and status
 - Custom filename and content templates
 - Include comments in your notes
 
@@ -63,6 +63,17 @@ Filter by who the item is assigned to:
 | **Assigned to specific** | Items assigned to specific users |
 | **Unassigned** | Only unassigned items |
 | **Any assigned** | All items with any assignee |
+
+### Reviewer Filters
+
+Filter pull requests by who is requested to review:
+
+| Mode | Behavior |
+|------|----------|
+| **Review requested from me** | PRs where you are requested as reviewer |
+| **Review requested from specific** | PRs with specific requested reviewers |
+| **No review requested** | PRs without review requests |
+| **Any review requested** | All PRs with at least one review request |
 
 ## Update Modes
 

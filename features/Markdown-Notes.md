@@ -53,6 +53,7 @@ The YAML frontmatter contains GitHub metadata:
 | `milestone` | Milestone name |
 | `created` | Creation date |
 | `updated` | Last update date |
+| `requested_reviewers` | Requested reviewers (PRs only) |
 
 ## Filename Templates
 
@@ -147,19 +148,19 @@ Comments are formatted as:
 Full list of available variables:
 
 ### Basic
-`{number}`, `{title}`, `{body}`, `{state}`, `{url}`
+`{number}`, `{title}`, `{body}`, `{state}`, `{url}`, `{type}`
 
 ### People
-`{author}`, `{assignees}`, `{reviewers}`
+`{author}`, `{assignee}`, `{assignees}`, `{assignees_yaml}`
 
 ### Dates
-`{created_at}`, `{updated_at}`, `{closed_at}`
+`{created}`, `{updated}`, `{closed}`
 
 ### Metadata
-`{labels}`, `{milestone}`, `{repository}`, `{owner}`
+`{labels}`, `{labels_yaml}`, `{milestone}`, `{repository}`, `{owner}`, `{repoName}`
 
 ### Pull Requests
-`{branch}`, `{base_branch}`, `{additions}`, `{deletions}`
+`{baseBranch}`, `{headBranch}`, `{merged}`, `{mergedAt}`, `{mergeable}`
 
 See [[Template-Variables]] for complete reference.
 

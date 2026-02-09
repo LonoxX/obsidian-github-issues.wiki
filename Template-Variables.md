@@ -54,6 +54,7 @@ This page documents all available template variables for filename and content te
 | `{merged}` | Is merged | `true`, `false` |
 | `{baseBranch}` | Target branch | `main` |
 | `{headBranch}` | Source branch | `feature/login` |
+| `{requested_reviewers}` | Requested reviewers (frontmatter only) | `["reviewer1", "reviewer2"]` |
 
 ## Additional Info
 
@@ -139,3 +140,7 @@ Use `{variable:content}` to show content only if the variable has a value.
 - `project_iteration` - Shows content if in an iteration
 - `sub_issues` - Shows content if has sub-issues
 - `parent_issue` - Shows content if has parent issue
+
+## Template Logic
+
+For advanced template features like **if/elif/else blocks**, **value mappings**, and **dynamic project fields**, see [[Template-Logic]].

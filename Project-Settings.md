@@ -118,3 +118,9 @@ Use conditional blocks to show content only when in a project:
 ```
 
 See [[Example-Templates#Project Template]] for a complete example.
+
+## Profile
+
+Each project is assigned a profile that provides its default settings (folders, templates, sync behavior). You can change the profile in the project settings dropdown.
+
+See [[Settings-Profiles]] for how to create and manage profiles.

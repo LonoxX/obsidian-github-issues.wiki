@@ -73,6 +73,10 @@ Show content only when a variable has a value:
 {sub_issues:## Sub-Issues\n{sub_issues_list}}
 ```
 
+## Template Logic
+
+For advanced template features like **if/elif/else blocks**, **value mappings**, and **dynamic project fields**, see [[Template-Logic]].
+
 ## Pull Request Specific
 
 ```markdown

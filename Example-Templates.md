@@ -331,6 +331,83 @@ allowDelete: true
 {% endpersist %}
 ```
 
+## Advanced Template
+
+A template showcasing if/elif/else blocks, value mappings, and dynamic project fields.
+
+```markdown
+---
+title: "{title_yaml}"
+number: {number}
+status: "{status}"
+type: "{type}"
+created: "{created}"
+url: "{url}"
+author: "{author}"
+assignees: {assignees_yaml}
+labels: {labels_yaml}
+project: "{project}"
+updateMode: "none"
+allowDelete: true
+---
+
+# [{type|issue:Issue|pr:PR}] {title}
+
+> {status|open:Open|closed:Closed} | **#{number}** by @{author} on {created}
+
+{% if merged == "true" %}
+**Merged** on {mergedAt} into `{baseBranch}`
+{% elif status == "open" and labels contains "wip" %}
+**Work in Progress** — `{headBranch}` -> `{baseBranch}`
+{% elif status == "open" %}
+**Open** — `{headBranch}` -> `{baseBranch}`
+{% endif %}
+
+## Description
+
+{body}
+
+{% if labels contains "bug" %}
+> This is a **bug report**. Priority: {project_priority|High:Critical|Medium:Normal|Low:Minor|*:Unset}
+{% elif labels contains "feature" %}
+> This is a **feature request**.
+{% endif %}
+
+{project:## Project
+
+| Field | Value |
+|-------|-------|
+| **Project** | [{project}]({project_url}) |
+| **Status** | {project_status|Todo:Planned|In Progress:Active|Done:Completed|*:{project_status}} |
+| **Priority** | {project_priority|High:Critical|Medium:Normal|Low:Minor|*:Unset} |
+{project_iteration:| **Iteration** | {project_iteration} |}
+{project_field:Effort:| **Effort** | {project_field:Effort} |}
+}
+
+## Metadata
+
+- **Assignees:** {assignees}
+- **Labels:** {labels}
+{milestone:- **Milestone:** {milestone}}
+
+{sub_issues:## Sub-Issues ({sub_issues_progress})
+
+{sub_issues_list}
+}
+
+{parent_issue:> **Parent Issue:** {parent_issue_link}
+}
+
+---
+
+**[View on GitHub]({url})**
+
+{% persist "notes" %}
+## My Notes
+
+{% endpersist %}
+```
+
 ## Tips for Using Templates
 
 1. **Copy to your vault** - Save the template as a `.md` file in your vault
@@ -340,6 +417,7 @@ allowDelete: true
 
 See also:
 - [[Template-Variables]] - All available variables
+- [[Template-Logic]] - If/elif/else, value mappings, dynamic fields
 - [[Content-Templates]] - How templates work
 - [[Persist-Blocks]] - Protecting custom content
 - [[Sub-Issues]] - Sub-issues feature

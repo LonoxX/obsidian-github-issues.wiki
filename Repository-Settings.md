@@ -139,6 +139,37 @@ When using "Assigned to specific", enter comma-separated usernames.
 
 Click **Fetch collaborators** to load users from the repository.
 
+## Reviewer Filters
+
+Filter pull requests by requested reviewers. This filter only applies to pull requests.
+
+### Enable Reviewer Filter
+
+Turn on reviewer-based filtering for pull requests.
+
+### Filter Mode
+
+| Mode | Behavior |
+|------|----------|
+| Review requested from me | Only PRs where you are requested as a reviewer |
+| Review requested from specific | PRs with specific requested reviewers |
+| No review requested | Only PRs with no review requests |
+| Any review requested | All PRs with at least one review request |
+
+### Specific Reviewers
+
+When using "Review requested from specific", enter comma-separated usernames.
+
+### Fetch Collaborators
+
+Click **Fetch collaborators** to load users from the repository.
+
+## Profile
+
+Each repository is assigned a profile that provides its default settings. You can change the profile in the repository settings dropdown.
+
+See [[Settings-Profiles]] for how to create and manage profiles.
+
 ## Global Settings Override
 
 ### Ignore Global Settings

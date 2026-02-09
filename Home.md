@@ -7,6 +7,7 @@ Welcome to the documentation for the GitHub Issues plugin!
 
 ## Settings
 
+- [[Settings-Profiles]] - Reusable configuration profiles
 - [[Repository-Settings]] - Configure issue/PR tracking per repository
 - [[Project-Settings]] - GitHub Projects and Kanban view
 - [[Sync-Settings]] - Automatic sync and cleanup
@@ -15,6 +16,7 @@ Welcome to the documentation for the GitHub Issues plugin!
 ## Templates
 
 - [[Template-Variables]] - All available template variables
+- [[Template-Logic]] - If/elif/else, value mappings, dynamic fields
 - [[Filename-Templates]] - Customize note filenames
 - [[Content-Templates]] - Custom content templates
 - [[Example-Templates]] - Ready-to-use template examples
