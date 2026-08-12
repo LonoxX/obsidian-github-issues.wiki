@@ -24,11 +24,11 @@ Each tracked project has its own settings:
 
 Folder path for issue files. Supports variables:
 
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `{project}` | Project title | `My Project` |
-| `{owner}` | Project owner | `LonoxX` |
-| `{project_number}` | Project number | `1` |
+| Variable           | Description    | Example      |
+| ------------------ | -------------- | ------------ |
+| `{project}`        | Project title  | `My Project` |
+| `{owner}`          | Project owner  | `LonoxX`     |
+| `{project_number}` | Project number | `1`          |
 
 Example: `GitHub/{project}` → `GitHub/My Project/`
 
@@ -51,6 +51,7 @@ Include GitHub sub-issues in generated files.
 ### Pull Requests Storage
 
 Same options as Issues:
+
 - Folder Template
 - Use Custom Folder
 - Filename Template
@@ -88,19 +89,20 @@ Don't download issues/PRs that have a hidden status. This saves API calls and ke
 
 When using content templates with projects, additional variables are available:
 
-| Variable | Description |
-|----------|-------------|
-| `{project}` | Project title |
-| `{project_url}` | Project URL |
-| `{project_number}` | Project number |
-| `{project_status}` | Item's status in project |
-| `{project_priority}` | Priority field value |
-| `{project_iteration}` | Iteration/sprint name |
-| `{project_iteration_start}` | Iteration start date |
-| `{project_iteration_duration}` | Iteration duration (days) |
-| `{projects}` | All projects (comma-separated) |
-| `{project_fields}` | Custom fields as YAML |
-| `{project_field:FieldName}` | Access specific custom field |
+| Variable                       | Description                    |
+| ------------------------------ | ------------------------------ |
+| `{project}`                    | Project title                  |
+| `{project_id}`                 | Project ID (stable, unique)    |
+| `{project_url}`                | Project URL                    |
+| `{project_number}`             | Project number                 |
+| `{project_status}`             | Item's status in project       |
+| `{project_priority}`           | Priority field value           |
+| `{project_iteration}`          | Iteration/sprint name          |
+| `{project_iteration_start}`    | Iteration start date           |
+| `{project_iteration_duration}` | Iteration duration (days)      |
+| `{projects}`                   | All projects (comma-separated) |
+| `{project_fields}`             | Custom fields as YAML          |
+| `{project_field:FieldName}`    | Access specific custom field   |
 
 See [[Template-Variables#GitHub Projects]] for complete reference.
 
@@ -110,11 +112,12 @@ Use conditional blocks to show content only when in a project:
 
 ```markdown
 {project:## Project Info
+
 - **Project:** [{project}]({project_url})
 - **Status:** {project_status}
-{project_priority:- **Priority:** {project_priority}}
-{project_iteration:- **Iteration:** {project_iteration}}
-}
+  {project_priority:- **Priority:** {project_priority}}
+  {project_iteration:- **Iteration:** {project_iteration}}
+  }
 ```
 
 See [[Example-Templates#Project Template]] for a complete example.

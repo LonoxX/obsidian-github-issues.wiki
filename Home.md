@@ -1,6 +1,7 @@
 # GitHub Issues for Obsidian - Wiki
 
 Welcome to the documentation for the GitHub Issues plugin!
+
 ## Getting Started
 
 - [[Getting-Started]] - Installation and initial setup

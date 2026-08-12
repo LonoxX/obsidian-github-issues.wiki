@@ -10,16 +10,16 @@ GitHub Sub-Issues allow you to break down large issues into smaller, trackable p
 
 ## Template Variables
 
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `{sub_issues_count}` | Total count | `5` |
-| `{sub_issues_open}` | Open count | `3` |
-| `{sub_issues_closed}` | Closed count | `2` |
-| `{sub_issues_progress}` | Progress | `2 of 5` |
-| `{sub_issues_list}` | Formatted list | See below |
-| `{sub_issues_simple_list}` | Simple list | See below |
-| `{sub_issues_yaml}` | YAML array | `[1, 2, 3]` |
-| `{sub_issues_numbers}` | Numbers only | `#1, #2, #3` |
+| Variable                   | Description    | Example      |
+| -------------------------- | -------------- | ------------ |
+| `{sub_issues_count}`       | Total count    | `5`          |
+| `{sub_issues_open}`        | Open count     | `3`          |
+| `{sub_issues_closed}`      | Closed count   | `2`          |
+| `{sub_issues_progress}`    | Progress       | `2 of 5`     |
+| `{sub_issues_list}`        | Formatted list | See below    |
+| `{sub_issues_simple_list}` | Simple list    | See below    |
+| `{sub_issues_yaml}`        | YAML array     | `[1, 2, 3]`  |
+| `{sub_issues_numbers}`     | Numbers only   | `#1, #2, #3` |
 
 ## Display Formats
 
@@ -31,6 +31,7 @@ GitHub Sub-Issues allow you to break down large issues into smaller, trackable p
 ```
 
 **Features:**
+
 - Green dot (●) for open issues
 - Red dot (●) for closed issues
 - Internal Obsidian link if issue exists in vault
@@ -47,21 +48,21 @@ GitHub Sub-Issues allow you to break down large issues into smaller, trackable p
 
 If an issue is a sub-issue of another, you can display the parent:
 
-| Variable | Description |
-|----------|-------------|
-| `{parent_issue}` | Parent title |
+| Variable                | Description   |
+| ----------------------- | ------------- |
+| `{parent_issue}`        | Parent title  |
 | `{parent_issue_number}` | Parent number |
-| `{parent_issue_url}` | Parent URL |
-| `{parent_issue_link}` | Markdown link |
-| `{parent_issue_state}` | Parent state |
+| `{parent_issue_url}`    | Parent URL    |
+| `{parent_issue_link}`   | Markdown link |
+| `{parent_issue_state}`  | Parent state  |
 
 ## Template Example
 
 ```markdown
 ---
 title: "{title_yaml}"
-number: {number}
-sub_issues: {sub_issues_yaml}
+number: { number }
+sub_issues: { sub_issues_yaml }
 ---
 
 # {title}
@@ -83,7 +84,7 @@ The status icons use CSS classes that you can customize:
 
 ```css
 :root {
-  --github-issues-sub-issue-open-color: #22c55e;   /* Green */
+  --github-issues-sub-issue-open-color: #22c55e; /* Green */
   --github-issues-sub-issue-closed-color: #ef4444; /* Red */
 }
 

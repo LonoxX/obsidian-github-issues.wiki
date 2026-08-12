@@ -29,11 +29,11 @@ For each project, configure where files are stored:
 
 **Folder Template Variables:**
 
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `{project}` | Project title | `My Project` |
-| `{owner}` | Project owner | `LonoxX` |
-| `{project_number}` | Project number | `1` |
+| Variable           | Description    | Example      |
+| ------------------ | -------------- | ------------ |
+| `{project}`        | Project title  | `My Project` |
+| `{owner}`          | Project owner  | `LonoxX`     |
+| `{project_number}` | Project number | `1`          |
 
 **Example:** `GitHub/{project}` creates `GitHub/My Project/`
 
@@ -56,6 +56,7 @@ Open the Kanban board with: **Open GitHub Projects Kanban** (command palette)
 5. Click **Refresh from GitHub** to reload options
 
 **Options:**
+
 - **Show Empty Columns:** Display columns with no items
 - **Skip Hidden Statuses:** Don't sync items with hidden status
 
@@ -63,18 +64,44 @@ Open the Kanban board with: **Open GitHub Projects Kanban** (command palette)
 
 When using templates with projects, additional variables are available:
 
-| Variable | Description |
-|----------|-------------|
-| `{project}` | Project title |
-| `{project_url}` | Project URL |
-| `{project_number}` | Project number |
-| `{project_status}` | Item's status |
-| `{project_priority}` | Priority value |
-| `{project_iteration}` | Iteration/sprint name |
-| `{project_iteration_start}` | Iteration start date |
-| `{project_iteration_duration}` | Iteration duration |
-| `{project_fields}` | All custom fields as YAML |
-| `{project_field:FieldName}` | Specific custom field |
+| Variable                       | Description                 |
+| ------------------------------ | --------------------------- |
+| `{project}`                    | Project title               |
+| `{project_id}`                 | Project ID (stable, unique) |
+| `{project_url}`                | Project URL                 |
+| `{project_number}`             | Project number              |
+| `{project_status}`             | Item's status               |
+| `{project_priority}`           | Priority value              |
+| `{project_iteration}`          | Iteration/sprint name       |
+| `{project_iteration_start}`    | Iteration start date        |
+| `{project_iteration_duration}` | Iteration duration          |
+| `{project_fields}`             | All custom fields as YAML   |
+| `{project_field:FieldName}`    | Specific custom field       |
+
+### Why `{project_id}` matters
+
+The default note format writes `project_id` into the frontmatter automatically. If you use a
+**custom content template**, add it yourself:
+
+```markdown
+project_id: "{project_id}"
+```
+
+The Kanban view uses this ID to decide which board a note belongs to. Without it the plugin
+falls back to the folder path and the project title, which is ambiguous if two projects share
+a folder or have the same name. The ID is stable and unique, so the assignment stays correct
+in those cases.
+
+Wrap it in a conditional so plain repository issues, which have no project data, don't get an
+empty field. Keeping the line break _inside_ the block avoids leaving a blank line behind:
+
+```markdown
+url: "{url}"{project_id:
+project: "{project}"
+project_id: "{project_id}"
+project_status: "{project_status}"}
+tags:
+```
 
 ## Conditional Content
 
@@ -82,11 +109,12 @@ Show content only when the issue is in a project:
 
 ```markdown
 {project:## Project Info
+
 - **Project:** [{project}]({project_url})
 - **Status:** {project_status}
-{project_priority:- **Priority:** {project_priority}}
-{project_iteration:- **Iteration:** {project_iteration}}
-}
+  {project_priority:- **Priority:** {project_priority}}
+  {project_iteration:- **Iteration:** {project_iteration}}
+  }
 ```
 
 ## Example Template
@@ -95,6 +123,7 @@ Show content only when the issue is in a project:
 ---
 title: "{title_yaml}"
 project: "{project}"
+project_id: "{project_id}"
 status: "{project_status}"
 priority: "{project_priority}"
 ---

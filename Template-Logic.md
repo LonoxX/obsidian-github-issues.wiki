@@ -113,7 +113,7 @@ Status: {status|open:Active|closed:Done}
 **Priority mapping:**
 
 ```markdown
-Priority: {project_priority|High:Critical|Medium:Normal|Low:Minor|*:Unset}
+Priority: {project_priority|High:Critical|Medium:Normal|Low:Minor|\*:Unset}
 ```
 
 **Type labels:**
@@ -155,6 +155,7 @@ This works with all project field types: text, number, date, single select, iter
 ---
 
 See also:
+
 - [[Template-Variables]] - All available template variables
 - [[Content-Templates]] - Custom content templates
 - [[Example-Templates]] - Ready-to-use template examples

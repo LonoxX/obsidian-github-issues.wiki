@@ -9,16 +9,16 @@ A balanced template with frontmatter and metadata section.
 ```markdown
 ---
 title: "{title_yaml}"
-number: {number}
+number: { number }
 status: "{status}"
 created: "{created}"
 url: "{url}"
 opened_by: "{author}"
-assignees: {assignees_yaml}
-labels: {labels_yaml}
+assignees: { assignees_yaml }
+labels: { labels_yaml }
 milestone: "{milestone}"
-comments: {commentsCount}
-locked: {isLocked}
+comments: { commentsCount }
+locked: { isLocked }
 updateMode: "none"
 allowDelete: true
 ---
@@ -38,8 +38,8 @@ allowDelete: true
 - **Comments:** {commentsCount}
 - **Created:** {created}
 - **Updated:** {updated}
-{closed:- **Closed:** {closed}}
-{milestone:- **Milestone:** {milestone}}
+  {closed:- **Closed:** {closed}}
+  {milestone:- **Milestone:** {milestone}}
 
 {labels_hash}
 
@@ -55,18 +55,18 @@ Template for pull requests with branch information.
 ```markdown
 ---
 title: "{title_yaml}"
-number: {number}
+number: { number }
 status: "{status}"
 created: "{created}"
 url: "{url}"
 opened_by: "{author}"
-assignees: {assignees_yaml}
-labels: {labels_yaml}
+assignees: { assignees_yaml }
+labels: { labels_yaml }
 milestone: "{milestone}"
-comments: {commentsCount}
-locked: {isLocked}
-merged: {merged}
-mergeable: {mergeable}
+comments: { commentsCount }
+locked: { isLocked }
+merged: { merged }
+mergeable: { mergeable }
 base_branch: "{baseBranch}"
 head_branch: "{headBranch}"
 updateMode: "none"
@@ -87,7 +87,7 @@ allowDelete: true
 - **Head Branch:** `{headBranch}`
 - **Merged:** {merged}
 - **Mergeable:** {mergeable}
-{mergedAt:- **Merged At:** {mergedAt}}
+  {mergedAt:- **Merged At:** {mergedAt}}
 
 ## Metadata
 
@@ -96,8 +96,8 @@ allowDelete: true
 - **Comments:** {commentsCount}
 - **Created:** {created}
 - **Updated:** {updated}
-{closed:- **Closed:** {closed}}
-{milestone:- **Milestone:** {milestone}}
+  {closed:- **Closed:** {closed}}
+  {milestone:- **Milestone:** {milestone}}
 
 {labels_hash}
 
@@ -113,13 +113,13 @@ A compact template using a table for details.
 ```markdown
 ---
 title: "{title_yaml}"
-number: {number}
+number: { number }
 status: "{status}"
 created: "{created}"
 url: "{url}"
 opened_by: "{author}"
-assignees: {assignees_yaml}
-labels: {labels_yaml}
+assignees: { assignees_yaml }
+labels: { labels_yaml }
 updateMode: "none"
 allowDelete: true
 ---
@@ -134,15 +134,15 @@ allowDelete: true
 
 ## Details
 
-| Field | Value |
-|-------|-------|
-| Status | {status} |
-| Repository | {repository} |
-| Assignees | {assignees} |
-| Labels | {labels} |
-| Comments | {commentsCount} |
-| Created | {created} |
-| Updated | {updated} |
+| Field      | Value           |
+| ---------- | --------------- |
+| Status     | {status}        |
+| Repository | {repository}    |
+| Assignees  | {assignees}     |
+| Labels     | {labels}        |
+| Comments   | {commentsCount} |
+| Created    | {created}       |
+| Updated    | {updated}       |
 
 ## Quick Links
 
@@ -152,7 +152,7 @@ allowDelete: true
 
 ---
 
-*Last updated: {updated}*
+_Last updated: {updated}_
 ```
 
 ## Detailed Template
@@ -162,14 +162,14 @@ A comprehensive template with comments section.
 ```markdown
 ---
 title: "{title_yaml}"
-number: {number}
+number: { number }
 status: "{status}"
 type: "{type}"
 repository: "{repository}"
 created: "{created}"
 author: "{author}"
-assignees: {assignees_yaml}
-labels: {labels_yaml}
+assignees: { assignees_yaml }
+labels: { labels_yaml }
 updateMode: "none"
 allowDelete: true
 ---
@@ -207,7 +207,7 @@ allowDelete: true
 
 ---
 
-*Last updated: {updated}*
+_Last updated: {updated}_
 ```
 
 ## Project Template
@@ -217,15 +217,16 @@ Template with GitHub Projects integration.
 ```markdown
 ---
 title: "{title_yaml}"
-number: {number}
+number: { number }
 status: "{status}"
 type: "{type}"
 repository: "{repository}"
 created: "{created}"
 author: "{author}"
-assignees: {assignees_yaml}
-labels: {labels_yaml}
+assignees: { assignees_yaml }
+labels: { labels_yaml }
 project: "{project}"
+project_id: "{project_id}"
 project_status: "{project_status}"
 project_priority: "{project_priority}"
 project_iteration: "{project_iteration}"
@@ -239,12 +240,13 @@ allowDelete: true
 
 {project:## Project
 
-| Field | Value |
-|-------|-------|
-| **Project** | [{project}]({project_url}) |
-| **Status** | {project_status} |
-| **Priority** | {project_priority} |
-| **Iteration** | {project_iteration} |
+| Field         | Value                      |
+| ------------- | -------------------------- |
+| **Project**   | [{project}]({project_url}) |
+| **Status**    | {project_status}           |
+| **Priority**  | {project_priority}         |
+| **Iteration** | {project_iteration}        |
+
 }
 
 ## Summary
@@ -276,7 +278,7 @@ allowDelete: true
 
 ---
 
-*Last updated: {updated}*
+_Last updated: {updated}_
 ```
 
 ## Sub-Issues Template
@@ -286,14 +288,14 @@ Template with sub-issues support.
 ```markdown
 ---
 title: "{title_yaml}"
-number: {number}
+number: { number }
 status: "{status}"
 created: "{created}"
 url: "{url}"
 author: "{author}"
-assignees: {assignees_yaml}
-labels: {labels_yaml}
-sub_issues: {sub_issues_yaml}
+assignees: { assignees_yaml }
+labels: { labels_yaml }
+sub_issues: { sub_issues_yaml }
 updateMode: "none"
 allowDelete: true
 ---
@@ -326,6 +328,7 @@ allowDelete: true
 **[View on GitHub]({url})**
 
 {% persist "notes" %}
+
 ## My Notes
 
 {% endpersist %}
@@ -338,15 +341,16 @@ A template showcasing if/elif/else blocks, value mappings, and dynamic project f
 ```markdown
 ---
 title: "{title_yaml}"
-number: {number}
+number: { number }
 status: "{status}"
 type: "{type}"
 created: "{created}"
 url: "{url}"
 author: "{author}"
-assignees: {assignees_yaml}
-labels: {labels_yaml}
+assignees: { assignees_yaml }
+labels: { labels_yaml }
 project: "{project}"
+project_id: "{project_id}"
 updateMode: "none"
 allowDelete: true
 ---
@@ -368,27 +372,29 @@ allowDelete: true
 {body}
 
 {% if labels contains "bug" %}
-> This is a **bug report**. Priority: {project_priority|High:Critical|Medium:Normal|Low:Minor|*:Unset}
-{% elif labels contains "feature" %}
+
+> This is a **bug report**. Priority: {project_priority|High:Critical|Medium:Normal|Low:Minor|\*:Unset}
+> {% elif labels contains "feature" %}
 > This is a **feature request**.
-{% endif %}
+> {% endif %}
 
 {project:## Project
 
-| Field | Value |
-|-------|-------|
-| **Project** | [{project}]({project_url}) |
-| **Status** | {project_status|Todo:Planned|In Progress:Active|Done:Completed|*:{project_status}} |
-| **Priority** | {project_priority|High:Critical|Medium:Normal|Low:Minor|*:Unset} |
-{project_iteration:| **Iteration** | {project_iteration} |}
-{project_field:Effort:| **Effort** | {project_field:Effort} |}
+| Field                  | Value                      |
+| ---------------------- | -------------------------- | ---------------------- | ------------------ | -------------- | -------------------- |
+| **Project**            | [{project}]({project_url}) |
+| **Status**             | {project_status            | Todo:Planned           | In Progress:Active | Done:Completed | \*:{project_status}} |
+| **Priority**           | {project_priority          | High:Critical          | Medium:Normal      | Low:Minor      | \*:Unset}            |
+| {project_iteration:    | **Iteration**              | {project_iteration}    | }                  |
+| {project_field:Effort: | **Effort**                 | {project_field:Effort} | }                  |
+
 }
 
 ## Metadata
 
 - **Assignees:** {assignees}
 - **Labels:** {labels}
-{milestone:- **Milestone:** {milestone}}
+  {milestone:- **Milestone:** {milestone}}
 
 {sub_issues:## Sub-Issues ({sub_issues_progress})
 
@@ -403,6 +409,7 @@ allowDelete: true
 **[View on GitHub]({url})**
 
 {% persist "notes" %}
+
 ## My Notes
 
 {% endpersist %}
@@ -416,6 +423,7 @@ allowDelete: true
 4. **Use persist blocks** - Add `{% persist "name" %}` blocks for your own notes
 
 See also:
+
 - [[Template-Variables]] - All available variables
 - [[Template-Logic]] - If/elif/else, value mappings, dynamic fields
 - [[Content-Templates]] - How templates work

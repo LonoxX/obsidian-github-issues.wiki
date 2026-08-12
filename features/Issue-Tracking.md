@@ -25,16 +25,17 @@ Or add manually by entering `owner/repo` (e.g., `LonoxX/obsidian-github-issues`)
 
 For each repository, you can enable:
 
-| Option | Description |
-|--------|-------------|
-| **Track Issues** | Create notes for issues |
-| **Track Pull Requests** | Create notes for PRs |
-| **Include Closed** | Also track closed items |
-| **Include Comments** | Add comments to notes |
+| Option                  | Description             |
+| ----------------------- | ----------------------- |
+| **Track Issues**        | Create notes for issues |
+| **Track Pull Requests** | Create notes for PRs    |
+| **Include Closed**      | Also track closed items |
+| **Include Comments**    | Add comments to notes   |
 
 ### 3. Sync
 
 Click the **GitHub sync** icon in the ribbon or use the command palette:
+
 - **Sync GitHub issues & pull requests**
 
 ## Filtering
@@ -43,12 +44,13 @@ Click the **GitHub sync** icon in the ribbon or use the command palette:
 
 Only track issues/PRs with specific labels:
 
-| Mode | Behavior |
-|------|----------|
-| **Include** | Only items **with** these labels |
+| Mode        | Behavior                                     |
+| ----------- | -------------------------------------------- |
+| **Include** | Only items **with** these labels             |
 | **Exclude** | All items **except** those with these labels |
 
 **Example:** Track only bugs and features:
+
 - Enable label filter
 - Mode: Include
 - Labels: `bug, enhancement`
@@ -57,33 +59,33 @@ Only track issues/PRs with specific labels:
 
 Filter by who the item is assigned to:
 
-| Mode | Behavior |
-|------|----------|
-| **Assigned to me** | Items assigned to the token owner |
-| **Assigned to specific** | Items assigned to specific users |
-| **Unassigned** | Only unassigned items |
-| **Any assigned** | All items with any assignee |
+| Mode                     | Behavior                          |
+| ------------------------ | --------------------------------- |
+| **Assigned to me**       | Items assigned to the token owner |
+| **Assigned to specific** | Items assigned to specific users  |
+| **Unassigned**           | Only unassigned items             |
+| **Any assigned**         | All items with any assignee       |
 
 ### Reviewer Filters
 
 Filter pull requests by who is requested to review:
 
-| Mode | Behavior |
-|------|----------|
-| **Review requested from me** | PRs where you are requested as reviewer |
-| **Review requested from specific** | PRs with specific requested reviewers |
-| **No review requested** | PRs without review requests |
-| **Any review requested** | All PRs with at least one review request |
+| Mode                               | Behavior                                 |
+| ---------------------------------- | ---------------------------------------- |
+| **Review requested from me**       | PRs where you are requested as reviewer  |
+| **Review requested from specific** | PRs with specific requested reviewers    |
+| **No review requested**            | PRs without review requests              |
+| **Any review requested**           | All PRs with at least one review request |
 
 ## Update Modes
 
 Control how existing notes are updated when the GitHub item changes:
 
-| Mode | Behavior |
-|------|----------|
-| **None** | Never update existing files |
+| Mode       | Behavior                                       |
+| ---------- | ---------------------------------------------- |
+| **None**   | Never update existing files                    |
 | **Update** | Replace content (preserves [[Persist-Blocks]]) |
-| **Append** | Add new content to the end |
+| **Append** | Add new content to the end                     |
 
 ## Automatic Cleanup
 

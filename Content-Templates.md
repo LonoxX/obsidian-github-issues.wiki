@@ -13,15 +13,15 @@ Content templates define the structure of issue and pull request notes. You can 
 ```markdown
 ---
 title: "{title_yaml}"
-number: {number}
+number: { number }
 state: "{state}"
 type: "{type}"
 created: "{created}"
 updated: "{updated}"
 url: "{url}"
 author: "{author}"
-assignees: {assignees_yaml}
-labels: {labels_yaml}
+assignees: { assignees_yaml }
+labels: { labels_yaml }
 ---
 
 # {title}
@@ -38,6 +38,7 @@ labels: {labels_yaml}
 {comments}
 
 {% persist "notes" %}
+
 ## My Notes
 
 {% endpersist %}
@@ -50,6 +51,7 @@ See [[Template-Variables]] for all available variables.
 ### Most Used Variables
 
 **Frontmatter:**
+
 - `{title_yaml}` - YAML-safe title
 - `{number}`, `{state}`, `{type}`
 - `{created}`, `{updated}`, `{closed}`
@@ -57,6 +59,7 @@ See [[Template-Variables]] for all available variables.
 - `{url}`, `{author}`
 
 **Content:**
+
 - `{title}` - For headings
 - `{body}` - Issue/PR description
 - `{comments}` - Formatted comments section
@@ -83,7 +86,7 @@ For advanced template features like **if/elif/else blocks**, **value mappings**,
 ---
 baseBranch: "{baseBranch}"
 headBranch: "{headBranch}"
-merged: {merged}
+merged: { merged }
 ---
 
 {merged:This PR was merged on {mergedAt}.}
@@ -96,17 +99,19 @@ merged: {merged}
 ```markdown
 ---
 project: "{project}"
+project_id: "{project_id}"
 status: "{project_status}"
 priority: "{project_priority}"
 iteration: "{project_iteration}"
 ---
 
 {project:## Project Info
+
 - **Project:** [{project}]({project_url})
 - **Status:** {project_status}
-{project_priority:- **Priority:** {project_priority}}
-{project_iteration:- **Iteration:** {project_iteration}}
-}
+  {project_priority:- **Priority:** {project_priority}}
+  {project_iteration:- **Iteration:** {project_iteration}}
+  }
 ```
 
 ## Sub-Issues
@@ -122,6 +127,7 @@ iteration: "{project_iteration}"
 ```
 
 The `{sub_issues_list}` displays:
+
 - Status indicators (green/red dots)
 - Internal Obsidian links if the sub-issue exists in your vault
 - External GitHub links if not

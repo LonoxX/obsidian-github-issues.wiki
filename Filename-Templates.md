@@ -4,27 +4,27 @@ Filename templates define how issue and pull request notes are named in your vau
 
 ## Default Templates
 
-| Type | Default Template | Example Result |
-|------|------------------|----------------|
-| Issue | `Issue - {number}` | `Issue - 123.md` |
-| Pull Request | `PR - {number}` | `PR - 456.md` |
+| Type         | Default Template   | Example Result   |
+| ------------ | ------------------ | ---------------- |
+| Issue        | `Issue - {number}` | `Issue - 123.md` |
+| Pull Request | `PR - {number}`    | `PR - 456.md`    |
 
 ## Available Variables
 
 All variables from [[Template-Variables]] can be used, but these are most useful for filenames:
 
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `{number}` | Issue/PR number | `123` |
-| `{title}` | Title | `Fix login bug` |
-| `{status}` | Status | `open` |
-| `{author}` | Author username | `lonoxx` |
-| `{type}` | Type | `issue`, `pr` |
+| Variable        | Description        | Example          |
+| --------------- | ------------------ | ---------------- |
+| `{number}`      | Issue/PR number    | `123`            |
+| `{title}`       | Title              | `Fix login bug`  |
+| `{status}`      | Status             | `open`           |
+| `{author}`      | Author username    | `lonoxx`         |
+| `{type}`        | Type               | `issue`, `pr`    |
 | `{labels_hash}` | Labels as hashtags | `#bug #critical` |
-| `{owner}` | Repository owner | `LonoxX` |
-| `{repoName}` | Repository name | `my-repo` |
-| `{created}` | Creation date | `2026-01-15` |
-| `{updated}` | Update date | `2026-01-20` |
+| `{owner}`       | Repository owner   | `LonoxX`         |
+| `{repoName}`    | Repository name    | `my-repo`        |
+| `{created}`     | Creation date      | `2026-01-15`     |
+| `{updated}`     | Update date        | `2026-01-20`     |
 
 ## Examples
 
@@ -66,11 +66,11 @@ Issue - {number}              → Issue - 123.md
 
 For GitHub Projects, folder templates support:
 
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `{project}` | Project title | `My Project` |
-| `{owner}` | Project owner | `LonoxX` |
-| `{project_number}` | Project number | `1` |
+| Variable           | Description    | Example      |
+| ------------------ | -------------- | ------------ |
+| `{project}`        | Project title  | `My Project` |
+| `{owner}`          | Project owner  | `LonoxX`     |
+| `{project_number}` | Project number | `1`          |
 
 ### Examples
 
@@ -90,6 +90,7 @@ Projects/{project_number} - {project}   → Projects/1 - My Project/
 ## Character Sanitization
 
 The following characters are automatically replaced with `-`:
+
 - `< > : " | ? * \ /`
 - Newlines and tabs are replaced with spaces
 - Leading/trailing dots are removed

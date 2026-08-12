@@ -31,24 +31,25 @@ Where issue files will be stored. Default structure: `GitHub/<owner>/<repo>/`
 
 Instead of the default `Owner/Repository` structure, place all issues in a custom folder.
 
-| Option | Result |
-|--------|--------|
+| Option   | Result                                 |
+| -------- | -------------------------------------- |
 | Disabled | `GitHub/LonoxX/my-repo/Issue - 123.md` |
-| Enabled | `My Custom Folder/Issue - 123.md` |
+| Enabled  | `My Custom Folder/Issue - 123.md`      |
 
 ### Issue Update Mode
 
 How to handle updates when an issue changes on GitHub:
 
-| Mode | Behavior |
-|------|----------|
-| None | Don't update existing files |
+| Mode   | Behavior                                              |
+| ------ | ----------------------------------------------------- |
+| None   | Don't update existing files                           |
 | Update | Replace entire content (preserves [[Persist-Blocks]]) |
-| Append | Add new content to the end |
+| Append | Add new content to the end                            |
 
 ### Allow Issue Deletion
 
 When enabled, issue files are deleted when:
+
 - The issue is closed (after cleanup period)
 - The issue no longer matches your filters
 - The issue is deleted on GitHub
@@ -99,9 +100,9 @@ Turn on label-based filtering.
 
 ### Filter Mode
 
-| Mode | Behavior |
-|------|----------|
-| Include | Only track items **with** these labels |
+| Mode    | Behavior                                           |
+| ------- | -------------------------------------------------- |
+| Include | Only track items **with** these labels             |
 | Exclude | Track all items **except** those with these labels |
 
 ### Label Filters
@@ -124,12 +125,12 @@ Turn on assignee-based filtering.
 
 ### Filter Mode
 
-| Mode | Behavior |
-|------|----------|
-| Assigned to me | Only items assigned to the token owner |
-| Assigned to specific | Items assigned to specific users |
-| Unassigned | Only unassigned items |
-| Any assigned | All items with any assignee |
+| Mode                 | Behavior                               |
+| -------------------- | -------------------------------------- |
+| Assigned to me       | Only items assigned to the token owner |
+| Assigned to specific | Items assigned to specific users       |
+| Unassigned           | Only unassigned items                  |
+| Any assigned         | All items with any assignee            |
 
 ### Specific Assignees
 
@@ -149,12 +150,12 @@ Turn on reviewer-based filtering for pull requests.
 
 ### Filter Mode
 
-| Mode | Behavior |
-|------|----------|
-| Review requested from me | Only PRs where you are requested as a reviewer |
-| Review requested from specific | PRs with specific requested reviewers |
-| No review requested | Only PRs with no review requests |
-| Any review requested | All PRs with at least one review request |
+| Mode                           | Behavior                                       |
+| ------------------------------ | ---------------------------------------------- |
+| Review requested from me       | Only PRs where you are requested as a reviewer |
+| Review requested from specific | PRs with specific requested reviewers          |
+| No review requested            | Only PRs with no review requests               |
+| Any review requested           | All PRs with at least one review request       |
 
 ### Specific Reviewers
 

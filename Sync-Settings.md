@@ -46,6 +46,7 @@ Automatically delete local files for items that have been closed for longer than
 ### What Gets Cleaned Up
 
 Files are deleted when:
+
 1. The issue/PR is closed longer than the cleanup period
 2. The item no longer matches your filters (labels, assignees)
 3. The item was deleted on GitHub
@@ -67,18 +68,19 @@ Set to `false` to prevent automatic deletion of a specific file.
 
 Control how many notifications you see during sync:
 
-| Level | Shows |
-|-------|-------|
-| **Minimal** | Only errors and important messages |
-| **Normal** | Start/end of sync, errors |
-| **Extensive** | Detailed progress for each repository |
-| **Debug** | All debug messages (for troubleshooting) |
+| Level         | Shows                                    |
+| ------------- | ---------------------------------------- |
+| **Minimal**   | Only errors and important messages       |
+| **Normal**    | Start/end of sync, errors                |
+| **Extensive** | Detailed progress for each repository    |
+| **Debug**     | All debug messages (for troubleshooting) |
 
 ## Sync Behavior
 
 ### What Gets Synced
 
 Each sync operation:
+
 1. Fetches issues matching your filters
 2. Fetches pull requests matching your filters
 3. Creates new files for new items
@@ -89,6 +91,7 @@ Each sync operation:
 ### Update Detection
 
 Files are only updated when:
+
 - The `updated_at` timestamp on GitHub is newer
 - The issue/PR state changed (open ↔ closed)
 
@@ -101,6 +104,7 @@ Content inside [[Persist-Blocks]] is preserved during updates, even when using "
 ## Rate Limiting
 
 The plugin respects GitHub API rate limits:
+
 - **Authenticated:** 5,000 requests/hour
 - Sync operations are optimized to minimize API calls
 - Background sync helps spread requests over time

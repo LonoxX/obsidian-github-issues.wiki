@@ -6,6 +6,7 @@ Persist blocks allow you to add your own custom notes to GitHub issue and PR fil
 
 ```markdown
 {% persist "notes" %}
+
 ## My Notes
 
 - Your custom content here
@@ -37,6 +38,7 @@ You can have multiple persist blocks in one file:
 
 ```markdown
 {% persist "notes" %}
+
 ## My Notes
 
 General thoughts about this issue...
@@ -44,6 +46,7 @@ General thoughts about this issue...
 {% endpersist %}
 
 {% persist "todos" %}
+
 ## My Tasks
 
 - [ ] Review code
@@ -53,6 +56,7 @@ General thoughts about this issue...
 {% endpersist %}
 
 {% persist "related" %}
+
 ## Related
 
 - [[Other Issue]]
@@ -68,7 +72,7 @@ Add persist blocks to your content template:
 ```markdown
 ---
 title: "{title_yaml}"
-number: {number}
+number: { number }
 ---
 
 # {title}
@@ -78,6 +82,7 @@ number: {number}
 {comments}
 
 {% persist "notes" %}
+
 ## Notes
 
 {% endpersist %}

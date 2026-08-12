@@ -10,36 +10,37 @@ There are two types of profiles:
 
 Control how issues and pull requests are tracked for repositories:
 
-| Setting | Description |
-|---------|-------------|
-| Track Issues / PRs | Enable or disable tracking |
-| Update Mode | None, Update, or Append |
-| Folder | Storage path for files |
-| Filename Template | Filename pattern (see [[Filename-Templates]]) |
-| Content Template | Custom content template (see [[Content-Templates]]) |
-| Include Comments | Include issue/PR comments |
-| Include Closed | Track closed issues/PRs |
-| Allow Deletion | Auto-delete when closed or filtered out |
-| Include Sub-Issues | Include GitHub sub-issues |
+| Setting            | Description                                         |
+| ------------------ | --------------------------------------------------- |
+| Track Issues / PRs | Enable or disable tracking                          |
+| Update Mode        | None, Update, or Append                             |
+| Folder             | Storage path for files                              |
+| Filename Template  | Filename pattern (see [[Filename-Templates]])       |
+| Content Template   | Custom content template (see [[Content-Templates]]) |
+| Include Comments   | Include issue/PR comments                           |
+| Include Closed     | Track closed issues/PRs                             |
+| Allow Deletion     | Auto-delete when closed or filtered out             |
+| Include Sub-Issues | Include GitHub sub-issues                           |
 
 ### Project Profiles
 
 Control how project items are stored and displayed:
 
-| Setting | Description |
-|---------|-------------|
-| Issue / PR Folder | Folder path (supports `{project}` variable) |
-| Filename Template | Filename pattern for issues and PRs |
-| Content Template | Custom content template |
+| Setting              | Description                                 |
+| -------------------- | ------------------------------------------- |
+| Issue / PR Folder    | Folder path (supports `{project}` variable) |
+| Filename Template    | Filename pattern for issues and PRs         |
+| Content Template     | Custom content template                     |
 | Skip Hidden Statuses | Don't sync items with hidden status columns |
-| Show Empty Columns | Display empty Kanban columns |
-| Include Sub-Issues | Include GitHub sub-issues |
+| Show Empty Columns   | Display empty Kanban columns                |
+| Include Sub-Issues   | Include GitHub sub-issues                   |
 
 ## Managing Profiles
 
 ### Default Profiles
 
 The plugin comes with two built-in default profiles:
+
 - **Default** (Repository) - Used for all repositories unless changed
 - **Default** (Project) - Used for all projects unless changed
 
