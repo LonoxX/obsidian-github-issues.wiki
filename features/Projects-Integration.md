@@ -1,12 +1,11 @@
-# GitHub Projects Integration
+# Projects Integration
 
-Integrate GitHub Projects (v2) with your Obsidian vault. View your project boards as Kanban views and track project-specific metadata like status, priority, and iterations.
+Integrate GitHub Projects (v2), Gitea projects and GitLab issue boards with your Obsidian vault. View your project boards as Kanban views and track project-specific metadata like status, priority, and iterations.
 
 ## Overview
 
-- Track GitHub Projects across organizations
+- GitHub Projects across organizations, Gitea projects and GitLab boards of your tracked repositories
 - Visual Kanban board in Obsidian
-- Drag-and-drop between columns
 - Custom field support (status, priority, iteration)
 - Project-specific templates
 
@@ -14,14 +13,12 @@ Integrate GitHub Projects (v2) with your Obsidian vault. View your project board
 
 ### 1. Load Projects
 
-1. Open plugin settings
-2. Navigate to **GitHub Projects** section
-3. Click **Load Projects**
-4. Browse the **Available Projects** tab
-5. Select projects to track
-6. Click **Add Selected Projects**
+1. Open the **Projects** tab in the plugin settings (shown when a server is enabled)
+2. Under **Browse projects** pick the server and click **Load**
+3. Tick the projects, or use **Select all**
+4. Click **Add selected**
 
-Projects are loaded from your tracked repositories and organizations.
+GitHub loads the projects of your account and organizations, Gitea and GitLab those of your tracked repositories.
 
 ### 2. Configure Storage
 
@@ -29,23 +26,42 @@ For each project, configure where files are stored:
 
 **Folder Template Variables:**
 
-| Variable           | Description    | Example      |
-| ------------------ | -------------- | ------------ |
-| `{project}`        | Project title  | `My Project` |
-| `{owner}`          | Project owner  | `LonoxX`     |
-| `{project_number}` | Project number | `1`          |
+| Variable           | Description           | Example      |
+| ------------------ | --------------------- | ------------ |
+| `{provider}`       | Name of the server    | `Gitea`      |
+| `{providerId}`     | Internal id of server | `forgejo-2`  |
+| `{project}`        | Project title         | `My Project` |
+| `{owner}`          | Project owner         | `LonoxX`     |
+| `{project_number}` | Project number        | `1`          |
 
-**Example:** `GitHub/{project}` creates `GitHub/My Project/`
+**Default:** `{provider}/{project}`, for example `GitHub/My Project/` or `Gitea/My Project/`
 
 ## Kanban View
 
-Open the Kanban board with: **Open GitHub Projects Kanban** (command palette)
+Open the Kanban board with: **Open projects kanban** (command palette)
+
+[[images/kanban.png|alt=Kanban board of a Gitea project]]
+
+[[images/kanban-github.png|alt=Kanban board of a GitHub project]]
+
+### GitLab boards
+
+GitLab places the cards by rules, the plugin does the same:
+
+- closed issues go to **Closed**
+- open issues go to the first list whose label, assignee or milestone they match
+- all other open issues go to **Open**
+
+Project boards come from your tracked repositories, group boards from the groups they belong to.
+
+[[images/kanban-gitlab.png|alt=Kanban board of a GitLab issue board]]
 
 ### Features
 
 - Visual board organized by status columns
 - Tab navigation between projects
 - Click cards to open the note
+- Read-only: the board mirrors the server, nothing is changed there
 
 ### Customize Columns
 
@@ -53,7 +69,7 @@ Open the Kanban board with: **Open GitHub Projects Kanban** (command palette)
 2. Find **Status Columns** section
 3. **Drag** to reorder columns
 4. **Toggle visibility** (eye icon) to show/hide
-5. Click **Refresh from GitHub** to reload options
+5. Click **Refresh columns** to reload them
 
 **Options:**
 
@@ -138,11 +154,11 @@ priority: "{project_priority}"
 
 ## Workflow Example
 
-1. Create a GitHub Project for your sprint
+1. Create a project or board for your sprint on GitHub, Gitea or GitLab
 2. Add issues to the project with status columns
 3. Sync with Obsidian - issues get project metadata
 4. Open Kanban view to see your sprint board
-5. Drag cards to update status (syncs to GitHub)
+5. Change the status on the server, the board follows on the next sync
 6. Link project issues in your daily notes
 
 ## Related

@@ -2,6 +2,8 @@
 
 Configure date formatting, content escaping, and global defaults.
 
+[[images/advanced-settings.png|alt=Advanced settings in the General tab]]
+
 ### Examples
 
 | Format                | Output                |
@@ -26,6 +28,10 @@ Security level for handling content from GitHub. This affects issue/PR body text
 | **Normal**      | Basic escaping              | Templater/Dataview compatibility  |
 | **Strict**      | Remove dangerous characters | General use (recommended)         |
 | **Very Strict** | Minimal allowed characters  | Maximum security                  |
+
+Switching to **Disabled** asks for confirmation:
+
+[[images/confirm-disable-escaping.png|alt=Confirmation before disabling escaping]]
 
 ### Escape Hash Tags
 

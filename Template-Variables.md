@@ -4,20 +4,22 @@ This page documents all available template variables for filename and content te
 
 ## Basic Information
 
-| Variable       | Description                   | Example                  |
-| -------------- | ----------------------------- | ------------------------ |
-| `{title}`      | Issue/PR title                | `Fix login bug`          |
-| `{title_yaml}` | Issue/PR title (YAML-escaped) | `Fix \"login\" bug`      |
-| `{number}`     | Issue/PR number               | `123`                    |
-| `{status}`     | Current status                | `open`, `closed`         |
-| `{state}`      | Alias for status              | `open`, `closed`         |
-| `{author}`     | Username who created it       | `lonoxx`                 |
-| `{body}`       | Issue/PR description          | Full description text    |
-| `{url}`        | Web URL                       | `https://github.com/...` |
-| `{repository}` | Full repository name          | `owner/repo`             |
-| `{owner}`      | Repository owner              | `owner`                  |
-| `{repoName}`   | Repository name only          | `repo`                   |
-| `{type}`       | Type identifier               | `issue` or `pr`          |
+| Variable       | Description                   | Example                            |
+| -------------- | ----------------------------- | ---------------------------------- |
+| `{title}`      | Issue/PR title                | `Fix login bug`                    |
+| `{title_yaml}` | Issue/PR title (YAML-escaped) | `Fix \"login\" bug`                |
+| `{number}`     | Issue/PR number               | `123`                              |
+| `{status}`     | Current status                | `open`, `closed`                   |
+| `{state}`      | Alias for status              | `open`, `closed`                   |
+| `{author}`     | Username who created it       | `lonoxx`                           |
+| `{body}`       | Issue/PR description          | Full description text              |
+| `{url}`        | Web URL                       | `https://github.com/...`           |
+| `{repository}` | Full repository name          | `owner/repo`                       |
+| `{owner}`      | Repository owner              | `owner`                            |
+| `{repoName}`   | Repository name only          | `repo`                             |
+| `{provider}`   | Display name of the provider  | `GitHub`, `Forgejo (codeberg.org)` |
+| `{providerId}` | Id of the provider instance   | `github`, `forgejo-2`              |
+| `{type}`       | Type identifier               | `issue` or `pr`                    |
 
 ## Assignees
 

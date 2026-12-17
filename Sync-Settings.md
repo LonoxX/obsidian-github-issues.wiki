@@ -2,15 +2,17 @@
 
 Configure how and when the plugin synchronizes with GitHub.
 
+[[images/sync-settings.png|alt=Sync settings in the General tab]]
+
 ## Manual Sync
 
 ### Ribbon Icon
 
-Click the **GitHub sync** icon in the left ribbon to trigger a full sync.
+Click the **Sync Git issues & pull requests** icon in the left ribbon to trigger a full sync.
 
 ### Command
 
-Use the command palette: **Sync GitHub issues & pull requests**
+Use the command palette: **Sync all issues & pull requests**
 
 ## Automatic Sync
 

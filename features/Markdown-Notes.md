@@ -2,6 +2,8 @@
 
 Every GitHub issue and pull request becomes a markdown note in your vault. Customize the filename, content, and preserve your own additions across syncs.
 
+[[images/note-reading.png|alt=A synced issue note with its properties]]
+
 ## Overview
 
 - Automatic note creation for issues and PRs
@@ -70,9 +72,9 @@ Customize how files are named using variables:
 
 **Examples:**
 
-- `Issue - {number}` → `Issue - 42.md`
-- `{number} - {title}` → `42 - Fix login bug.md`
-- `[{state}] {title}` → `[open] Fix login bug.md`
+- `Issue - {number}` - `Issue - 42.md`
+- `{number} - {title}` - `42 - Fix login bug.md`
+- `[{state}] {title}` - `[open] Fix login bug.md`
 
 See [[Filename-Templates]] for all variables.
 

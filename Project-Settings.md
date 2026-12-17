@@ -1,22 +1,23 @@
 # Project Settings
 
-GitHub Projects (v2) integration allows you to track project boards and view them as Kanban boards in Obsidian.
+Track GitHub Projects (v2), Gitea projects and GitLab issue boards and view them as Kanban boards in Obsidian.
 
 ## Adding Projects
 
 ### Load Projects
 
-1. Go to **GitHub Projects** section in settings
-2. Click **Load Projects**
-3. Browse the **Available Projects** tab
-4. Select projects to track
-5. Click **Add Selected Projects**
+1. Open the **Projects** tab in the plugin settings (shown when a server is enabled)
+2. Under **Browse projects** pick the server and click **Load**
+3. Tick the projects, or use **Select all**
+4. Click **Add selected**
 
-Projects are loaded from your tracked repositories and organizations.
+[[images/projects-tab.png|alt=Projects tab with Browse projects]]
+
+GitHub loads the projects of your account and organizations, Gitea and GitLab those of your tracked repositories. Gitea columns and GitLab board lists become the status.
 
 ## Project Configuration
 
-Each tracked project has its own settings:
+Each tracked project has its own settings, opened with its gear icon:
 
 ### Issues Storage
 
@@ -24,13 +25,15 @@ Each tracked project has its own settings:
 
 Folder path for issue files. Supports variables:
 
-| Variable           | Description    | Example      |
-| ------------------ | -------------- | ------------ |
-| `{project}`        | Project title  | `My Project` |
-| `{owner}`          | Project owner  | `LonoxX`     |
-| `{project_number}` | Project number | `1`          |
+| Variable           | Description           | Example      |
+| ------------------ | --------------------- | ------------ |
+| `{provider}`       | Name of the server    | `Gitea`      |
+| `{providerId}`     | Internal id of server | `forgejo-2`  |
+| `{project}`        | Project title         | `My Project` |
+| `{owner}`          | Project owner         | `LonoxX`     |
+| `{project_number}` | Project number        | `1`          |
 
-Example: `GitHub/{project}` → `GitHub/My Project/`
+Default: `{provider}/{project}`, for example `GitHub/My Project/` or `Gitea/My Project/`
 
 #### Use Custom Folder
 
@@ -59,13 +62,16 @@ Same options as Issues:
 
 ## Kanban View
 
-Open the Kanban view with the command: **Open GitHub Projects Kanban**
+Open the Kanban view with the command: **Open projects kanban**
+
+[[images/kanban.png|alt=Kanban board of a Gitea project]]
 
 ### Features
 
 - Visual board organized by status columns
 - Tab navigation between projects
 - Click cards to open the note
+- Read-only: the board mirrors the server, nothing is changed there
 
 ### Customize Columns
 
@@ -75,7 +81,7 @@ Manage your project's status columns:
 
 - **Drag** to reorder columns
 - **Toggle visibility** (eye icon) to show/hide columns
-- **Refresh from GitHub** to reload status options
+- **Refresh columns** to reload them from the server
 
 #### Show Empty Columns
 
@@ -124,6 +130,6 @@ See [[Example-Templates#Project Template]] for a complete example.
 
 ## Profile
 
-Each project is assigned a profile that provides its default settings (folders, templates, sync behavior). You can change the profile in the project settings dropdown.
+Each project is assigned a profile that provides its default settings (folders, templates, sync behavior). Change it with the gear icon.
 
 See [[Settings-Profiles]] for how to create and manage profiles.

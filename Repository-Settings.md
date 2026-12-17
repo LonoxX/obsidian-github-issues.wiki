@@ -4,18 +4,47 @@ Each tracked repository has its own configuration for issues and pull requests.
 
 ## Adding Repositories
 
-### Load from GitHub
-
-1. Click **Load Repositories** in the settings
-2. Browse **Available Repositories** tab
-3. Select one or more repositories
-4. Click **Add Selected Repositories**
+Repositories are managed in the **Repositories** tab of the plugin settings. **Add repository** sits at the top, followed by the list of tracked repositories and **Browse a server** at the bottom.
 
 ### Add Manually
 
-1. Click **Add Repository Manually**
-2. Enter `owner/repo` format (e.g., `LonoxX/obsidian-github-issues`)
-3. Press Enter
+1. Enter `owner/repo` under **Add repository** (e.g., `LonoxX/obsidian-github-issues`)
+2. Choose the server and the profile
+3. Click **Add** or press Enter
+
+[[images/add-repository.png|alt=Add repository in the Repositories tab]]
+
+### Browse a server
+
+1. In the **Repositories** tab go to **Browse a server**
+2. Pick the server and click **Load**. Nothing is loaded before you click
+3. Open an owner and tick the repositories, or use **Select all**
+4. Choose a profile and click **Add selected**
+
+[[images/browse-repositories.png|alt=Browse a server directly in the Repositories tab]]
+
+## The repository list
+
+[[images/settings-overview.png|alt=Repositories tab with one collapsible group per provider]]
+
+- One collapsible group per provider
+- A search field appears with more than six repositories
+
+### Select several repositories
+
+Tick repositories, or a whole provider group, then use **Remove selected**. Notes stay in your vault.
+
+[[images/bulk-select.png|alt=Provider groups, one opened, with the bar for Select all, Deselect all and Remove selected]]
+
+## Settings of a repository
+
+Each row has **Sync now**, **Configure** (gear) and **Remove**. The gear opens the settings below the row:
+
+- **Provider** and **Profile** of the repository
+- **Escape hash tags** for this repository
+- the **Issues** and **Pull requests** settings described below
+
+[[images/repository-settings.png|alt=Settings of a single repository, opened below its row]]
 
 ## Issues Settings
 
@@ -167,7 +196,7 @@ Click **Fetch collaborators** to load users from the repository.
 
 ## Profile
 
-Each repository is assigned a profile that provides its default settings. You can change the profile in the repository settings dropdown.
+Each repository is assigned a profile that provides its default settings. Change it with the gear icon.
 
 See [[Settings-Profiles]] for how to create and manage profiles.
 

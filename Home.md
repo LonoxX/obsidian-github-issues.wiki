@@ -1,16 +1,19 @@
-# GitHub Issues for Obsidian - Wiki
+# Git Issues and Pull Requests for Obsidian - Wiki
 
-Welcome to the documentation for the GitHub Issues plugin!
+Welcome to the documentation for the plugin. It tracks issues and pull requests from GitHub, GitLab, Forgejo and Gitea (including Codeberg) in your vault.
+
+[[images/note-reading.png|alt=A synced issue note with its properties]]
 
 ## Getting Started
 
 - [[Getting-Started]] - Installation and initial setup
+- [[Providers]] - GitHub, GitLab, Forgejo, Gitea and Codeberg, tokens and multiple instances
 
 ## Settings
 
 - [[Settings-Profiles]] - Reusable configuration profiles
 - [[Repository-Settings]] - Configure issue/PR tracking per repository
-- [[Project-Settings]] - GitHub Projects and Kanban view
+- [[Project-Settings]] - Projects and Kanban view
 - [[Sync-Settings]] - Automatic sync and cleanup
 - [[Advanced-Settings]] - Date format, escaping, global defaults
 
@@ -26,7 +29,7 @@ Welcome to the documentation for the GitHub Issues plugin!
 ## Feature Guides
 
 - [[Issue-Tracking]] – Issue & Pull Request Tracking
-- [[Projects-Integration]] – GitHub Projects v2 & Kanban
+- [[Projects-Integration]] - GitHub, Gitea and GitLab projects, Kanban
 - [[Sub-Issues]] – Sub-Issues support
 - [[Markdown-Notes]] – Markdown notes generation
 

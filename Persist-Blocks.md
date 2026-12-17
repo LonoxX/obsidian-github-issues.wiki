@@ -94,3 +94,7 @@ number: { number }
 2. **Use meaningful names** - Makes it clear what each block is for
 3. **Don't nest blocks** - Persist blocks cannot be nested inside each other
 4. **Keep formatting simple** - Complex formatting might affect position detection
+
+## Credits
+
+Persist blocks were inspired by the [Zotero Integration](https://github.com/mgmeyers/obsidian-zotero-integration).

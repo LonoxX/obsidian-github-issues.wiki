@@ -10,30 +10,47 @@ There are two types of profiles:
 
 Control how issues and pull requests are tracked for repositories:
 
-| Setting            | Description                                         |
-| ------------------ | --------------------------------------------------- |
-| Track Issues / PRs | Enable or disable tracking                          |
-| Update Mode        | None, Update, or Append                             |
-| Folder             | Storage path for files                              |
-| Filename Template  | Filename pattern (see [[Filename-Templates]])       |
-| Content Template   | Custom content template (see [[Content-Templates]]) |
-| Include Comments   | Include issue/PR comments                           |
-| Include Closed     | Track closed issues/PRs                             |
-| Allow Deletion     | Auto-delete when closed or filtered out             |
-| Include Sub-Issues | Include GitHub sub-issues                           |
+| Setting            | Description                                               |
+| ------------------ | --------------------------------------------------------- |
+| Track Issues / PRs | Enable or disable tracking                                |
+| Update Mode        | None, Update, or Append                                   |
+| Folder             | Storage path for files, supports placeholders (see below) |
+| Filename Template  | Filename pattern (see [[Filename-Templates]])             |
+| Content Template   | Custom content template (see [[Content-Templates]])       |
+| Include Comments   | Include issue/PR comments                                 |
+| Include Closed     | Track closed issues/PRs                                   |
+| Allow Deletion     | Auto-delete when closed or filtered out                   |
+| Include Sub-Issues | Include GitHub sub-issues                                 |
+
+### Folder placeholders
+
+The issue and pull request folders of a repository profile accept these placeholders:
+
+| Placeholder    | Value                                                        | Example               |
+| -------------- | ------------------------------------------------------------ | --------------------- |
+| `{provider}`   | Display name of the provider instance                        | `GitHub`, `Gitea`     |
+| `{providerId}` | Internal id of the instance                                  | `github`, `forgejo-2` |
+| `{owner}`      | Repository owner, nested GitLab groups become nested folders | `LonoxX`              |
+| `{repo}`       | Repository name                                              | `LonoxX-Testing`      |
+
+Without `{owner}` or `{repo}` the notes go into `owner/repo` subfolders, just like before. So `Issues/{provider}` stores the issues of `LonoxX/LonoxX-Testing` on GitHub in `Issues/GitHub/LonoxX/LonoxX-Testing`.
+
+Use `{provider}` whenever you track repositories with the same name on different servers, so their notes do not mix.
+
+[[images/profile-folders.png|alt=Repository profile with the folder Issues/{provider}]]
 
 ### Project Profiles
 
 Control how project items are stored and displayed:
 
-| Setting              | Description                                 |
-| -------------------- | ------------------------------------------- |
-| Issue / PR Folder    | Folder path (supports `{project}` variable) |
-| Filename Template    | Filename pattern for issues and PRs         |
-| Content Template     | Custom content template                     |
-| Skip Hidden Statuses | Don't sync items with hidden status columns |
-| Show Empty Columns   | Display empty Kanban columns                |
-| Include Sub-Issues   | Include GitHub sub-issues                   |
+| Setting              | Description                                         |
+| -------------------- | --------------------------------------------------- |
+| Issue / PR Folder    | Folder path (supports `{provider}` and `{project}`) |
+| Filename Template    | Filename pattern for issues and PRs                 |
+| Content Template     | Custom content template                             |
+| Skip Hidden Statuses | Don't sync items with hidden status columns         |
+| Show Empty Columns   | Display empty Kanban columns                        |
+| Include Sub-Issues   | Include GitHub sub-issues                           |
 
 ## Managing Profiles
 
@@ -48,11 +65,11 @@ Default profiles can be edited but not deleted.
 
 ### Create a Profile
 
-1. Go to **Settings > Profiles**
-2. Click the **+** button in the profile toolbar
+1. Open the **Profiles** tab in the plugin settings
+2. Click the **+** button next to the profile dropdown
 3. Enter a name for the profile
 4. Select the type: **Repository** or **Project**
-5. Configure the profile settings
+5. Configure the profile settings, they are shown right below the dropdown
 
 ### Duplicate a Profile
 
@@ -60,7 +77,7 @@ Click the **copy** button to create a copy of the currently selected profile. Th
 
 ### Rename a Profile
 
-Select a custom profile and change its name in the text field below the dropdown.
+Select a custom profile and change it under **Name** below the dropdown.
 
 ### Delete a Profile
 

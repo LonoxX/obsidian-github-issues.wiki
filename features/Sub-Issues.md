@@ -4,9 +4,12 @@ GitHub Sub-Issues allow you to break down large issues into smaller, trackable p
 
 ## Enabling Sub-Issues
 
-1. Go to plugin settings
-2. Expand your repository settings
-3. Enable **"Include sub-issues"**
+1. Open the **Profiles** tab
+2. Enable **Include sub-issues**
+
+The note of the parent issue then lists its sub-issues:
+
+[[images/sub-issues.png|alt=Sub-issue list with status dots in an issue note]]
 
 ## Template Variables
 

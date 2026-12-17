@@ -31,53 +31,55 @@ All variables from [[Template-Variables]] can be used, but these are most useful
 ### Simple Templates
 
 ```
-Issue - {number}              → Issue - 123.md
-{number} - {title}            → 123 - Fix login bug.md
-{type} {number}               → issue 123.md
+Issue - {number}              - Issue - 123.md
+{number} - {title}            - 123 - Fix login bug.md
+{type} {number}               - issue 123.md
 ```
 
 ### With Repository Info
 
 ```
-{owner}/{repoName} - {number}           → LonoxX/my-repo - 123.md
-{repoName}-{number} {title}             → my-repo-123 Fix login bug.md
+{owner}/{repoName} - {number}           - LonoxX/my-repo - 123.md
+{repoName}-{number} {title}             - my-repo-123 Fix login bug.md
 ```
 
 ### With Status
 
 ```
-[{status}] {title} ({number})           → [open] Fix login bug (123).md
-{number} - {title} [{status}]           → 123 - Fix login bug [open].md
+[{status}] {title} ({number})           - [open] Fix login bug (123).md
+{number} - {title} [{status}]           - 123 - Fix login bug [open].md
 ```
 
 ### With Labels
 
 ```
-{number} {title} {labels_hash}          → 123 Fix login bug #bug #critical.md
+{number} {title} {labels_hash}          - 123 Fix login bug #bug #critical.md
 ```
 
 ### With Author
 
 ```
-{author} - {number} - {title}           → lonoxx - 123 - Fix login bug.md
+{author} - {number} - {title}           - lonoxx - 123 - Fix login bug.md
 ```
 
 ## Folder Templates (Projects)
 
 For GitHub Projects, folder templates support:
 
-| Variable           | Description    | Example      |
-| ------------------ | -------------- | ------------ |
-| `{project}`        | Project title  | `My Project` |
-| `{owner}`          | Project owner  | `LonoxX`     |
-| `{project_number}` | Project number | `1`          |
+| Variable           | Description           | Example      |
+| ------------------ | --------------------- | ------------ |
+| `{provider}`       | Name of the server    | `Gitea`      |
+| `{providerId}`     | Internal id of server | `forgejo-2`  |
+| `{project}`        | Project title         | `My Project` |
+| `{owner}`          | Project owner         | `LonoxX`     |
+| `{project_number}` | Project number        | `1`          |
 
 ### Examples
 
 ```
-GitHub/{project}                        → GitHub/My Project/
-{owner}/Projects/{project}              → LonoxX/Projects/My Project/
-Projects/{project_number} - {project}   → Projects/1 - My Project/
+{provider}/{project}                    - Gitea/My Project/
+{owner}/Projects/{project}              - LonoxX/Projects/My Project/
+Projects/{project_number} - {project}   - Projects/1 - My Project/
 ```
 
 ## Tips

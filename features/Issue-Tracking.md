@@ -1,6 +1,6 @@
 # Issue & Pull Request Tracking
 
-Track GitHub issues and pull requests directly in your Obsidian vault. Each issue and PR becomes a markdown note with metadata, making it easy to link, search, and organize your development work.
+Track issues and pull requests from GitHub, GitLab, Forgejo, Gitea and Codeberg directly in your Obsidian vault. Each issue and PR becomes a markdown note with metadata, making it easy to link, search, and organize your development work.
 
 ## Overview
 
@@ -14,10 +14,10 @@ Track GitHub issues and pull requests directly in your Obsidian vault. Each issu
 
 ### 1. Add a Repository
 
-1. Open plugin settings
-2. Click **Load Repositories** to browse your GitHub repos
-3. Select one or more repositories
-4. Click **Add Selected Repositories**
+1. In the **Repositories** tab go to **Browse a server**
+2. Pick the server and click **Load**. Nothing is loaded before you click
+3. Open an owner and tick the repositories, or use **Select all**
+4. Choose a profile and click **Add selected**
 
 Or add manually by entering `owner/repo` (e.g., `LonoxX/obsidian-github-issues`).
 
@@ -34,9 +34,11 @@ For each repository, you can enable:
 
 ### 3. Sync
 
-Click the **GitHub sync** icon in the ribbon or use the command palette:
+[[images/vault-after-sync.png|alt=Synced issues and pull requests in the vault]]
 
-- **Sync GitHub issues & pull requests**
+Click the **Sync Git issues & pull requests** icon in the ribbon or use the command palette:
+
+- **Sync all issues & pull requests**
 
 ## Filtering
 
